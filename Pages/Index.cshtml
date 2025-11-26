@@ -1,0 +1,18 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Convert Test";
+}
+
+<h2>Convert Test</h2>
+
+<form method="get" asp-page-handler="Convert">
+    <label for="value">Enter a number or word:</label>
+    <input type="text" id="value" name="value" />
+    <button type="submit">submit</button>
+</form>
+
+@if (Model.Result != null)
+{
+    <p>Result: @Model.Result</p>
+}
